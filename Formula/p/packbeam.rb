@@ -6,11 +6,11 @@
 
 class Packbeam < Formula
   desc "A command-line utility for manipulating AtomVM PackBEAM files"
-  homepage "https://atomvm.net"
-  url "https://github.com/atomvm/atomvm_packbeam/archive/refs/tags/0.7.3.tar.gz"
-  sha256 "f84a4fa9de6447f9f3422b9bb4a6eca1acd788f0b99747d431bf1d9343bc3968"
+  homepage "https://atomvm.org"
+  url "https://github.com/atomvm/atomvm_packbeam/archive/refs/tags/0.7.5.tar.gz"
+  sha256 "3199d93c7c0c41465c8e1eb0e062a8890d8409e1bf57eb5f0d26d5a6ad118713"
   license "Apache License 2.0"
-  version "0.7.3"
+  version "0.7.5"
 
   depends_on "erlang" => :build
   depends_on "rebar3" => :build
